@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00FF66</color>
+    <color name="primaryVariant">#00CC55</color>
+    <color name="secondary">#000000</color>
+    <color name="secondaryVariant">#000000</color>
+    <color name="background">#000000</color>
+    <color name="surface">#000000</color>
+    <color name="surfaceAlt">#000000</color>
+    <color name="border">#00FF66</color>
+    <color name="textPrimary">#00FF66</color>
+    <color name="textMuted">#00CC55</color>
+    <color name="danger">#FF5C5C</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

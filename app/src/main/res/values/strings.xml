@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">0xVanity</string>
+    <string name="header_subtitle">EVM Vanity Address Generator</string>
+    <string name="chip_mainnet">EVM</string>
+    <string name="target_suffix">TARGET SUFFIX</string>
+    <string name="suffix_help">Allowed chars: 0-9, a-f. Longer suffix means longer search time.</string>
+    <string name="live_metrics">LIVE METRICS</string>
+
+    <string name="suffix_hint">Enter suffix (example: c0de)</string>
+    <string name="generate">Start Search</string>
+    <string name="stop">Stop</string>
+    <string name="status_idle">Status: Idle</string>
+    <string name="status_running">Status: Searching...</string>
+    <string name="status_stopped">Status: Stopped</string>
+    <string name="status_found">Status: Found (%.2f s)</string>
+    <string name="status_error">Status: Error (%1$s)</string>
+    <string name="attempts_default">Attempts: 0</string>
+    <string name="speed_default">Speed: 0.00 wallets/s</string>
+    <string name="attempts_format">Attempts: %,d</string>
+    <string name="speed_format">Speed: %,.2f wallets/s</string>
+    <string name="expected_default">Expected average: -</string>
+    <string name="expected_format">Expected average: %1$s tries (~%2$s)</string>
+    <string name="eta_default">ETA: -</string>
+    <string name="eta_format">ETA: %1$s</string>
+
+    <string name="address">WALLET ADDRESS</string>
+    <string name="private_key">PRIVATE KEY (KEEP SECRET)</string>
+    <string name="copy_address">Copy Address</string>
+    <string name="copy_private_key">Copy Private Key</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="nothing_to_copy">Nothing to copy</string>
+
+    <string name="error_suffix_empty">Please enter a suffix.</string>
+    <string name="error_suffix_hex">Suffix must contain only 0-9 and a-f.</string>
+    <string name="error_suffix_length">Suffix cannot be longer than 40 hex chars.</string>
+</resources>

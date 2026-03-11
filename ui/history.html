@@ -1,0 +1,222 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LịchSử</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100;200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-accent-foreground: var(--accent-foreground);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-popover: var(--popover);
+        --color-popover-foreground: var(--popover-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --color-chart-1: var(--chart-1);
+        --color-chart-2: var(--chart-2);
+        --color-chart-3: var(--chart-3);
+        --color-chart-4: var(--chart-4);
+        --color-chart-5: var(--chart-5);
+
+        --font-font-sans: var(--font-sans);
+        --font-font-heading: var(--font-heading);
+        --font-font-serif: var(--font-serif);
+        --font-font-mono: var(--font-mono);
+
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --radius-xl: calc(var(--radius) + 4px);
+      }
+
+      :root {
+          --background: #090B0F;
+        --foreground: #F4F4F5;
+        --primary: #00FF9D;
+        --primary-foreground: #0F1117;
+        --secondary: #242832;
+        --secondary-foreground: #F4F4F5;
+        --muted: #1F232B;
+        --muted-foreground: #8B949E;
+        --accent: #00FF9D;
+        --accent-foreground: #0F1117;
+        --destructive: #E06C75;
+        --card: #12151C;
+        --card-foreground: #F4F4F5;
+        --popover: #1A1D24;
+        --popover-foreground: #F4F4F5;
+        --border: #2A2F3A;
+        --input: #14171F;
+        --ring: #00FF9D;
+        --chart-1: #00FF9D;
+        --chart-2: #61AFEF;
+        --chart-3: #C678DD;
+        --chart-4: #E5C07B;
+        --chart-5: #E06C75;
+
+        --font-sans: "Geist";
+        --font-heading: "Space Grotesk";
+        --font-serif: "Playfair Display";
+        --font-mono: "JetBrains Mono";
+
+        --radius: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="min-h-screen bg-background text-foreground flex flex-col font-sans pb-24">
+      <header
+        class="pt-14 pb-6 px-6 sticky top-0 bg-background/80 backdrop-blur-xl z-30 border-b border-white/5 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <button
+            class="p-2.5 rounded-full bg-secondary/50 text-muted-foreground border border-border/50"
+          >
+            <iconify-icon icon="solar:arrow-left-linear" class="text-xl"></iconify-icon>
+          </button>
+          <h1 class="text-lg font-heading font-bold tracking-tight">Lịch sử tạo ví</h1>
+        </div>
+        <button
+          class="text-xs font-bold text-destructive bg-destructive/10 px-3 py-1.5 rounded-lg border border-destructive/20"
+        >
+          XÓA TẤT CẢ
+        </button>
+      </header>
+      <main class="flex-1 p-5 flex flex-col gap-4">
+        <div class="relative">
+          <iconify-icon
+            icon="solar:magnifer-linear"
+            class="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground"
+          ></iconify-icon
+          ><input
+            type="text"
+            placeholder="Tìm kiếm suffix..."
+            class="w-full bg-input border border-border rounded-xl py-3 pl-11 pr-4 text-sm focus:outline-none focus:border-primary/50 transition-all"
+          />
+        </div>
+        <div class="hidden flex-1 flex flex-col items-center justify-center py-20 opacity-50">
+          <iconify-icon icon="solar:box-minimalistic-linear" class="text-6xl mb-4"></iconify-icon>
+          <p class="text-sm font-medium">Chưa có ví nào được tạo</p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <div
+            class="bg-card border border-border rounded-2xl p-4 flex flex-col gap-3 group active:scale-[0.98] transition-transform"
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="size-2 rounded-full bg-primary"></span
+                ><span class="text-xs font-mono font-bold text-primary">0x...C0DE</span>
+              </div>
+              <span class="text-[10px] text-muted-foreground">14:20 • 25/05/2024</span>
+            </div>
+            <div
+              class="bg-background/50 rounded-xl p-3 font-mono text-[11px] text-muted-foreground break-all relative group-hover:text-foreground transition-colors"
+            >
+              0x71C34aA8701081192F45EEB10755a55734B8c0de<button
+                class="absolute right-2 bottom-2 size-7 flex items-center justify-center bg-secondary rounded-lg border border-border"
+              >
+                <iconify-icon icon="solar:copy-linear"></iconify-icon>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <div class="flex gap-4">
+                <div class="flex flex-col">
+                  <span class="text-[9px] uppercase text-muted-foreground font-bold"
+                    >Số lần thử</span
+                  ><span class="text-xs font-mono">1.2M</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-[9px] uppercase text-muted-foreground font-bold">Thời gian</span
+                  ><span class="text-xs font-mono">0.5s</span>
+                </div>
+              </div>
+              <button class="text-primary p-2">
+                <iconify-icon icon="solar:share-linear" class="text-lg"></iconify-icon>
+              </button>
+            </div>
+          </div>
+          <div class="bg-card border border-border rounded-2xl p-4 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="size-2 rounded-full bg-primary"></span
+                ><span class="text-xs font-mono font-bold text-primary">0x...beef</span>
+              </div>
+              <span class="text-[10px] text-muted-foreground">10:15 • 24/05/2024</span>
+            </div>
+            <div
+              class="bg-background/50 rounded-xl p-3 font-mono text-[11px] text-muted-foreground break-all"
+            >
+              0x9928f6f287D17307B65E68C67f2E208A4E1Abeef
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <div class="flex gap-4">
+                <div class="flex flex-col">
+                  <span class="text-[9px] uppercase text-muted-foreground font-bold"
+                    >Số lần thử</span
+                  ><span class="text-xs font-mono">45k</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-[9px] uppercase text-muted-foreground font-bold">Thời gian</span
+                  ><span class="text-xs font-mono">0.1s</span>
+                </div>
+              </div>
+              <button class="text-primary p-2">
+                <iconify-icon icon="solar:share-linear" class="text-lg"></iconify-icon>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+      <nav
+        class="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-xl border-t border-border flex items-center justify-around h-20 px-6 z-40"
+      >
+        <button class="flex flex-col items-center gap-1 text-muted-foreground/60">
+          <iconify-icon icon="solar:home-2-linear" class="text-2xl"></iconify-icon
+          ><span class="text-[10px] font-bold uppercase tracking-tighter">Trang Chính</span></button
+        ><button class="flex flex-col items-center gap-1 text-primary">
+          <iconify-icon icon="solar:wallet-bold" class="text-2xl"></iconify-icon
+          ><span class="text-[10px] font-bold uppercase tracking-tighter">Ví Đã Lưu</span></button
+        ><button class="flex flex-col items-center gap-1 text-muted-foreground/60">
+          <iconify-icon icon="solar:ranking-linear" class="text-2xl"></iconify-icon
+          ><span class="text-[10px] font-bold uppercase tracking-tighter">Xếp Hạng</span></button
+        ><button class="flex flex-col items-center gap-1 text-muted-foreground/60">
+          <iconify-icon icon="solar:user-linear" class="text-2xl"></iconify-icon
+          ><span class="text-[10px] font-bold uppercase tracking-tighter">Tài Khoản</span>
+        </button>
+      </nav>
+    </div>
+  </body>
+</html>

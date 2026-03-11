@@ -1,0 +1,10 @@
+﻿{
+  "name": "vanity-address-android",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "android:apk": "gradlew.bat assembleDebug",
+    "android:install": "adb install -r app/build/outputs/apk/debug/app-debug.apk",
+    "android:apk:install": "npm run android:apk && npm run android:install"
+  }
+}

@@ -1,0 +1,6 @@
+@'
+.gradle-user/
+.gradle/
+**/build/
+.local.properties
+'@ | Out-File -Encoding utf8 .gitignore
