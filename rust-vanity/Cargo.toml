@@ -1,0 +1,19 @@
+[package]
+name = "rust-vanity"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+incremental = false
+
+[dependencies]
+hex = "0.4"
+num_cpus = "1.16"
+rand = { version = "0.8", features = ["small_rng"] }
+rand_chacha = "0.3"
+secp256k1 = { version = "0.29", features = ["global-context"] }
+tiny-keccak = { version = "2.0", features = ["keccak"] }

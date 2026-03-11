@@ -1,0 +1,6 @@
+address=0xea06fd0a7a62bdd620ea5569c7098644ccba7e00
+privateKey=0xf676def110af44d9d00ada0ebeaae26a6abb251283e2c8ba4536c7d31da398ea
+prefix=
+suffix=00
+unixTime=1772810485
+

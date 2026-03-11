@@ -1,0 +1,1 @@
+{"rustc":3674164131150989441,"features":"[]","declared_features":"[]","target":14281611682028514816,"profile":11856702683587007857,"path":5537731363719388877,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release\\.fingerprint\\num_cpus-3c28cb7f5707293a\\dep-lib-num_cpus","checksum":false}}],"rustflags":["-C","target-cpu=native"],"config":8247474407144887393,"compile_kind":0}
